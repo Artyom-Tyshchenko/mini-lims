@@ -18,7 +18,7 @@ software I used as a user during my 4+ years as an analytical chemist in pharma/
 ## Quick start (Docker)
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Artyom-Tyshchenko/mini-lims
 cd mini-lims
 docker compose up --build
 ```
